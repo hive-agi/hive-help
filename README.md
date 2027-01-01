@@ -1,5 +1,14 @@
 # hive-help
 
+<!-- hive-badges -->
+
+[![Clojars Project](https://img.shields.io/clojars/v/io.github.hive-agi/hive-help.svg)](https://clojars.org/io.github.hive-agi/hive-help)
+[![cljdoc](https://cljdoc.org/badge/io.github.hive-agi/hive-help)](https://cljdoc.org/d/io.github.hive-agi/hive-help/CURRENT)
+[![release](https://github.com/hive-agi/hive-help/actions/workflows/release.yml/badge.svg)](https://github.com/hive-agi/hive-help/actions/workflows/release.yml)
+[![License: MIT + No Capture License 1.1](https://img.shields.io/badge/License-MITNC--1.1-blue.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
+<!-- /hive-badges -->
+
 Shared Clojure helpers for actionable Hive error and help messages.
 
 The library is intentionally pure: it returns strings and data-first result
